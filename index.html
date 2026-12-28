@@ -523,7 +523,7 @@
  *            p = short-name จากโน้ตสินค้า, v = variant, q = qty, lt = line_total
  * ================================================================ */
 /* ===== GENERATED FROM CSV — สร้างด้วย build-dashboard.py — ห้ามแก้มือ ===== */
-const UPDATED = "2026-12-25";
+const UPDATED = "2026-12-28";
 
 const ORDERS = [
 {id:"ORD-2026-0001",ordered:"2026-07-16",due:"2026-07-19",name:"Pam",status:"delivered",payment:"paid",delivery:"delivery",shipping:"",total:"1049",notes:"",items:[{p:"Cheddar & Bacon",v:"ล็อตแรก ไซส์ใหญ่ (ราคาเปิดเตาพิเศษ)",q:"1",lt:"329"}]},
@@ -771,6 +771,11 @@ const ORDERS = [
 {id:"ORD-2026-0243",ordered:"2026-12-20",due:"2026-12-23",name:"พี่โจ๊ะ",status:"confirmed",payment:"unpaid",delivery:"",shipping:"",total:"280",notes:"ออเดอร์ที่ 2 ของพี่โจ๊ะ; OG ครึ่งก้อน 110 + Truffle ครึ่งก้อน 170; นัดพุธ 2026-12-23; ยังไม่ระบุวิธีรับ/ส่ง",items:[{p:"OG Sourdough",v:"ครึ่งก้อน",q:"0.5",lt:"110"},{p:"Truffle",v:"ครึ่งก้อน",q:"0.5",lt:"170"}]},
 {id:"ORD-2026-0244",ordered:"2026-12-25",due:"2026-12-26",name:"พี่หมุ่ย",status:"confirmed",payment:"unpaid",delivery:"pickup",shipping:"",total:"777",notes:"ลูกค้าใหม่ พี่หมุ่ย; OG 1 ก้อน 219 + Cheddar & Bacon 2 ก้อน 558 (ก้อนนึงแบ่ง 2 ถุง อีกก้อนปกติ); นัดรับเสาร์ 2026-12-26",items:[{p:"OG Sourdough",v:"",q:"1",lt:"219"},{p:"Cheddar & Bacon",v:"แบ่ง 2 ถุง",q:"1",lt:"279"},{p:"Cheddar & Bacon",v:"",q:"1",lt:"279"}]},
 {id:"ORD-2026-0245",ordered:"2026-12-24",due:"2026-12-24",name:"Golf",status:"delivered",payment:"paid",delivery:"pickup",shipping:"",total:"400",notes:"ออเดอร์ที่ 5 ของพี่กอล์ฟ; OG ครึ่งก้อน + Truffle ครึ่งก้อน + Cranberry Walnut ครึ่งก้อน; คิด 400 (ลด 20 จาก 420); รับแล้ว+จ่ายแล้ว 2026-12-24",items:[{p:"OG Sourdough",v:"ครึ่งก้อน",q:"0.5",lt:"105"},{p:"Truffle",v:"ครึ่งก้อน",q:"0.5",lt:"160"},{p:"Cranberry Walnut",v:"ครึ่งก้อน",q:"0.5",lt:"135"}]},
+{id:"ORD-2026-0246",ordered:"2026-12-28",due:"2026-12-28",name:"เจ๊อ้อย",status:"delivered",payment:"paid",delivery:"",shipping:"",total:"957",notes:"ลูกค้าใหม่ เจ๊อ้อย; Wholegrain 1.5 ก้อน 349 (249 + ครึ่งก้อน 100) + Cranberry Walnut 1 ก้อน 279 + Truffle 1 ก้อน 329; ส่งแล้ว+จ่ายแล้ว; ลงย้อนหลัง ไม่ได้ระบุวันจริง บันทึกเป็นวันที่ลง 2026-12-28",items:[{p:"Wholegrain",v:"",q:"1",lt:"249"},{p:"Wholegrain",v:"ครึ่งก้อน",q:"0.5",lt:"100"},{p:"Cranberry Walnut",v:"",q:"1",lt:"279"},{p:"Truffle",v:"",q:"1",lt:"329"}]},
+{id:"ORD-2026-0247",ordered:"2026-12-28",due:"2026-12-28",name:"คุณใหม่",status:"delivered",payment:"paid",delivery:"",shipping:"",total:"130",notes:"ออเดอร์ที่ 4 ของคุณใหม่; Wholegrain ครึ่งก้อน 130; ส่งแล้ว+จ่ายแล้ว; ลงย้อนหลัง ไม่ได้ระบุวันจริง บันทึกเป็นวันที่ลง 2026-12-28",items:[{p:"Wholegrain",v:"ครึ่งก้อน",q:"0.5",lt:"130"}]},
+{id:"ORD-2026-0248",ordered:"2026-12-28",due:"2026-12-29",name:"Wee",status:"confirmed",payment:"unpaid",delivery:"pickup",shipping:"",total:"558",notes:"ลูกค้าใหม่ Wee; Cranberry Walnut 1 ก้อน 279 + Cheddar & Bacon 1 ก้อน 279; นัดรับอังคาร 2026-12-29",items:[{p:"Cranberry Walnut",v:"",q:"1",lt:"279"},{p:"Cheddar & Bacon",v:"",q:"1",lt:"279"}]},
+{id:"ORD-2026-0249",ordered:"2026-12-28",due:"2026-12-29",name:"พี่ทอป",status:"confirmed",payment:"unpaid",delivery:"pickup",shipping:"",total:"548",notes:"ลูกค้าใหม่ พี่ทอป; OG 1 ก้อน 219 + Truffle 1 ก้อน 329; นัดรับอังคาร 2026-12-29",items:[{p:"OG Sourdough",v:"",q:"1",lt:"219"},{p:"Truffle",v:"",q:"1",lt:"329"}]},
+{id:"ORD-2026-0250",ordered:"2026-12-28",due:"2026-12-29",name:"เจ๊ทราย",status:"confirmed",payment:"unpaid",delivery:"pickup",shipping:"",total:"279",notes:"ลูกค้าใหม่ เจ๊ทราย; Cranberry Walnut 1 ก้อน 279; นัดรับอังคาร 2026-12-29",items:[{p:"Cranberry Walnut",v:"",q:"1",lt:"279"}]},
 ];
 /* ===== END GENERATED ===== */
 
